@@ -1,0 +1,1 @@
+Ce projet consiste à développer une application pour le robot Pepper, gamme de robots conçus et commercialisés par Softbank Robotics, afin de présenter l'IMERIR dans les différents salons et conventions auxquelles l'école prend part.
